@@ -1,0 +1,24 @@
+# KRONVEX AI For Beginners
+
+> Unified 6-Track, 24-Module Interactive AI Engineering Academy & Open-Source Curriculum (Apache-2.0, $0 Local, 6 Languages + Native Arabic RTL).
+
+## Tracks
+- Track 1: AI & Deep Learning Foundations (`/lessons/01-foundations.md`)
+- Track 2: Generative AI, Prompting & Hybrid RAG (`/lessons/02-genai-hybrid-rag.md`)
+- Track 3: AI Agents, Context Engineering & Code-Mode MCP (`/lessons/03-agents-context-mcp.md`)
+- Track 4: Edge AI, SLMs & $0 Sovereign Local AI (`/lessons/04-edge-slm-local.md`)
+- Track 5: Polyglot AI Engineering — Python 3.15, TypeScript, C#/.NET, Java/Spring AI (`/lessons/05-polyglot-engineering.md`)
+- Track 6: AI Security, Golden Evals & FinOps (`/lessons/06-security-evals-finops.md`)
+
+## Live Browser Labs ($0 API Cost)
+1. Subword Tokenizer & Multi-Provider Cost Calculator (EN + AR)
+2. 2D Neural Perceptron Gradient-Descent Trainer
+3. Hybrid BM25 + 64-Dim Vector RRF RAG Sandbox
+4. Code-Mode MCP vs Classic Schema Compression Simulator
+5. 4-Layer Prompt-Injection & PII Red-Team Arena
+6. Edge AI Quantization (FP16/Q8/Q4) & Hardware VRAM Estimator
+
+## Links
+- Organization: https://github.com/KRONVEX
+- Platform: https://kronvex.org
+- MCP Server: https://mcp.kronvex.org/mcp

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="KRONVEX AI For Beginners Light Banner">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6FAFF"/>
+      <stop offset="60%" stop-color="#EEF5FD"/>
+      <stop offset="100%" stop-color="#F8FBFF"/>
+    </linearGradient>
+    <linearGradient id="barL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0077C8"/>
+      <stop offset="55%" stop-color="#0E63D9"/>
+      <stop offset="100%" stop-color="#0E8F2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#bgL)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="21" fill="none" stroke="#C5D8EE" stroke-width="1.5"/>
+
+  <g transform="translate(56, 48)">
+    <rect width="312" height="30" rx="15" fill="#E3F2FD" stroke="#0077C8" stroke-opacity="0.45"/>
+    <circle cx="18" cy="15" r="5" fill="#0E8F2E"/>
+    <text x="32" y="20" fill="#0062A8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.1">APACHE-2.0 · $0 LOCAL · 6 LANGS + RTL</text>
+  </g>
+
+  <text x="56" y="132" fill="#0B1628" font-family="Segoe UI, Inter, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">KRONVEX AI For Beginners</text>
+  <text x="56" y="172" fill="#465D7A" font-family="Segoe UI, Inter, sans-serif" font-size="18">6 Tracks · 24 Modules · 6 Interactive Browser Labs · Python 3.15 / TS / C# / Java</text>
+  <rect x="56" y="196" width="240" height="4" rx="2" fill="url(#barL)"/>
+
+  <g transform="translate(56, 228)" font-family="Consolas, monospace" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="160" height="36" rx="10" fill="#FFFFFF" stroke="#0077C8" stroke-opacity="0.4"/>
+    <text x="16" y="23" fill="#0062A8">Foundations</text>
+    <rect x="174" y="0" width="166" height="36" rx="10" fill="#FFFFFF" stroke="#0E63D9" stroke-opacity="0.4"/>
+    <text x="190" y="23" fill="#0E55B8">Hybrid RAG</text>
+    <rect x="354" y="0" width="194" height="36" rx="10" fill="#FFFFFF" stroke="#0E8F2E" stroke-opacity="0.4"/>
+    <text x="370" y="23" fill="#0B6D23">Agents &amp; MCP -98%</text>
+    <rect x="562" y="0" width="170" height="36" rx="10" fill="#FFFFFF" stroke="#B77900" stroke-opacity="0.45"/>
+    <text x="578" y="23" fill="#8C5B00">Edge SLMs $0</text>
+  </g>
+
+  <g transform="translate(866, 52)">
+    <rect width="278" height="236" rx="18" fill="#FFFFFF" stroke="#C5D8EE" stroke-width="1.5"/>
+    <text x="20" y="32" fill="#4C607B" font-family="Consolas, monospace" font-size="12" font-weight="700">6 LIVE BROWSER LABS · $0</text>
+    <text x="20" y="64" fill="#0062A8" font-family="Consolas, monospace" font-size="12.5">01 Tokenizer &amp; Cost (EN/AR)</text>
+    <text x="20" y="94" fill="#0B6D23" font-family="Consolas, monospace" font-size="12.5">02 Neural Net 2D Trainer</text>
+    <text x="20" y="124" fill="#0E55B8" font-family="Consolas, monospace" font-size="12.5">03 Hybrid BM25+Vector RAG</text>
+    <text x="20" y="154" fill="#0B6D23" font-family="Consolas, monospace" font-size="12.5">04 Code-Mode MCP Simulator</text>
+    <text x="20" y="184" fill="#B5122D" font-family="Consolas, monospace" font-size="12.5">05 4-Layer Red-Team Arena</text>
+    <text x="20" y="214" fill="#8C5B00" font-family="Consolas, monospace" font-size="12.5">06 Edge Quant &amp; VRAM Calc</text>
+  </g>
+</svg>

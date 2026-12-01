@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="KRONVEX AI For Beginners 6-Track Learning Roadmap Light">
+  <rect width="1200" height="360" rx="20" fill="#F5F9FF" stroke="#C5D8EE" stroke-width="1.5"/>
+  <text x="36" y="42" fill="#0B1628" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="800">Unified 6-Track, 24-Module AI Engineering Path (Zero Cloud Lock-In)</text>
+  <text x="36" y="64" fill="#4C607B" font-family="Consolas, monospace" font-size="12">One cohesive open-source academy replacing 8 fragmented static curricula</text>
+
+  <g transform="translate(36, 92)">
+    <rect width="360" height="108" rx="14" fill="#FFFFFF" stroke="#0077C8" stroke-width="1.5"/>
+    <text x="18" y="28" fill="#0062A8" font-family="Consolas, monospace" font-size="12" font-weight="700">TRACK 01 · FOUNDATIONS (M01–M04)</text>
+    <text x="18" y="54" fill="#0B1628" font-family="Segoe UI, sans-serif" font-size="13.5">Perceptrons · Backprop · CNN/ViT</text>
+    <text x="18" y="78" fill="#4C607B" font-family="Segoe UI, sans-serif" font-size="12.5">Self-Attention &amp; Transformers</text>
+
+    <rect x="384" width="360" height="108" rx="14" fill="#FFFFFF" stroke="#0E63D9" stroke-width="1.5"/>
+    <text x="402" y="28" fill="#0E55B8" font-family="Consolas, monospace" font-size="12" font-weight="700">TRACK 02 · GENAI &amp; HYBRID RAG (M05–M08)</text>
+    <text x="402" y="54" fill="#0B1628" font-family="Segoe UI, sans-serif" font-size="13.5">BPE Tokens · Structured JSON · Embeddings</text>
+    <text x="402" y="78" fill="#4C607B" font-family="Segoe UI, sans-serif" font-size="12.5">BM25 + Vector RRF · RAG vs LoRA</text>
+
+    <rect x="768" width="360" height="108" rx="14" fill="#FFFFFF" stroke="#0E8F2E" stroke-width="1.5"/>
+    <text x="786" y="28" fill="#0B6D23" font-family="Consolas, monospace" font-size="12" font-weight="700">TRACK 03 · AGENTS &amp; MCP (M09–M12)</text>
+    <text x="786" y="54" fill="#0B1628" font-family="Segoe UI, sans-serif" font-size="13.5">Tool Loops · Context &amp; Memory</text>
+    <text x="786" y="78" fill="#4C607B" font-family="Segoe UI, sans-serif" font-size="12.5">Code-Mode MCP (-98.4%) · A2A</text>
+  </g>
+
+  <g transform="translate(36, 224)">
+    <rect width="360" height="108" rx="14" fill="#FFFFFF" stroke="#B77900" stroke-width="1.5"/>
+    <text x="18" y="28" fill="#8C5B00" font-family="Consolas, monospace" font-size="12" font-weight="700">TRACK 04 · EDGE SLMs $0 (M13–M16)</text>
+    <text x="18" y="54" fill="#0B1628" font-family="Segoe UI, sans-serif" font-size="13.5">SLMs 1B–32B · FP16/Q8/Q4 Quantization</text>
+    <text x="18" y="78" fill="#4C607B" font-family="Segoe UI, sans-serif" font-size="12.5">Local Ollama · Browser WebGPU · SLMOps</text>
+
+    <rect x="384" width="360" height="108" rx="14" fill="#FFFFFF" stroke="#00897B" stroke-width="1.5"/>
+    <text x="402" y="28" fill="#00695C" font-family="Consolas, monospace" font-size="12" font-weight="700">TRACK 05 · POLYGLOT LABS (M17–M20)</text>
+    <text x="402" y="54" fill="#0B1628" font-family="Segoe UI, sans-serif" font-size="13.5">Python 3.15 · TypeScript SSE</text>
+    <text x="402" y="78" fill="#4C607B" font-family="Segoe UI, sans-serif" font-size="12.5">C# / .NET IChatClient · Java Spring AI</text>
+
+    <rect x="768" width="360" height="108" rx="14" fill="#FFFFFF" stroke="#C81935" stroke-width="1.5"/>
+    <text x="786" y="28" fill="#B5122D" font-family="Consolas, monospace" font-size="12" font-weight="700">TRACK 06 · SECURITY &amp; EVALS (M21–M24)</text>
+    <text x="786" y="54" fill="#0B1628" font-family="Segoe UI, sans-serif" font-size="13.5">4-Layer Firewall · Golden Eval CI Gates</text>
+    <text x="786" y="78" fill="#4C607B" font-family="Segoe UI, sans-serif" font-size="12.5">ZeroBurn FinOps · Docker &amp; pgvector</text>
+  </g>
+</svg>
